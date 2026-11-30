@@ -6,6 +6,11 @@
 
 A Python-based scientific application for calculating the molar mass and elemental composition of chemical compounds.
 
+## 🚀 Live Demo
+
+Try the calculator here:
+https://molarmass-calculator-mrp8ahmgwuztnjml9ump9k.streamlit.app/
+
 
 
 \## Project Overview
