@@ -62,7 +62,7 @@ Clone this repository:
 
 ```bash
 
-git clone YOUR\_GITHUB\_REPOSITORY\_URL
+git clone https://github.com/mdasiqulislam/molarmass-calculator.git
 
 ```
 
@@ -74,7 +74,7 @@ Navigate to the project folder:
 
 ```bash
 
-cd "molmass calculator"
+cd molarmass-calculator
 
 ```
 
